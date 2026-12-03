@@ -3219,6 +3219,20 @@
       "jobTitle": "استشاري استشاري",
       "issueDate": "2026-12-01",
       "leaveType": "إجازة مرضية"
+    },
+    {
+      "leaveCode": "GSL26120319151",
+      "serviceCode": "GSL26120319151",
+      "nationalId": "1026670008",
+      "idNumber": "1026670008",
+      "name": "حمدان محمد عوض السحيمي",
+      "admissionDate": "2026-12-02",
+      "dischargeDate": "2026-12-03",
+      "leaveDuration": "2",
+      "doctorName": "ياسر المحمدي",
+      "jobTitle": "نائب أول باطنية",
+      "issueDate": "2026-12-03",
+      "leaveType": "إجازة مرضية"
     }
   ]
 }
