@@ -3247,6 +3247,20 @@
       "jobTitle": "طبيب عام",
       "issueDate": "2026-11-14",
       "leaveType": "إجازة مرضية"
+    },
+    {
+      "leaveCode": "GSL26120834243",
+      "serviceCode": "GSL26120834243",
+      "nationalId": "1141911113",
+      "idNumber": "1141911113",
+      "name": "حصه محمد البقمي",
+      "admissionDate": "2026-11-15",
+      "dischargeDate": "2026-11-15",
+      "leaveDuration": "1",
+      "doctorName": "فيصل العنزي",
+      "jobTitle": "استشاري باطنية",
+      "issueDate": "2026-11-15",
+      "leaveType": "إجازة مرضية"
     }
   ]
 }
