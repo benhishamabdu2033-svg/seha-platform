@@ -3303,6 +3303,20 @@
       "jobTitle": "طبيب عام",
       "issueDate": "2026-11-03",
       "leaveType": "إجازة مرضية"
+    },
+    {
+      "leaveCode": "GSL26110854543",
+      "serviceCode": "GSL26110854543",
+      "nationalId": "1125135226",
+      "idNumber": "1125135226",
+      "name": "نوف حامد بركه الجهني",
+      "admissionDate": "2026-11-08",
+      "dischargeDate": "2026-11-08",
+      "leaveDuration": "1",
+      "doctorName": "مشعل الغامدي",
+      "jobTitle": "طبيب عام",
+      "issueDate": "2026-11-08",
+      "leaveType": "إجازة مرضية"
     }
   ]
 }
