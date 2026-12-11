@@ -3345,6 +3345,20 @@
       "jobTitle": "طبيب عام",
       "issueDate": "2026-10-27",
       "leaveType": "إجازة مرضية"
+    },
+    {
+      "leaveCode": "GSL26121093595",
+      "serviceCode": "GSL26121093595",
+      "nationalId": "2556411060",
+      "idNumber": "2556411060",
+      "name": "عبدالعاطي احمد عبدالعاطي سرحان",
+      "admissionDate": "2026-12-10",
+      "dischargeDate": "2026-12-10",
+      "leaveDuration": "1",
+      "doctorName": "حسين حجلان",
+      "jobTitle": "استشاري باطنية",
+      "issueDate": "2026-12-10",
+      "leaveType": "إجازة مرضية"
     }
   ]
 }
