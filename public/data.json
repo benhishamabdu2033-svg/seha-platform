@@ -3387,6 +3387,20 @@
       "jobTitle": "استشاري باطنية",
       "issueDate": "2026-12-12",
       "leaveType": "إجازة مرضية"
+    },
+    {
+      "leaveCode": "GSL26121684251",
+      "serviceCode": "GSL26121684251",
+      "nationalId": "1006045106",
+      "idNumber": "1006045106",
+      "name": "رزان بدر علي",
+      "admissionDate": "2026-12-16",
+      "dischargeDate": "2026-12-16",
+      "leaveDuration": "1",
+      "doctorName": "سخر ابو الفيصل",
+      "jobTitle": "طبيب عام",
+      "issueDate": "2026-12-16",
+      "leaveType": "إجازة مرضية"
     }
   ]
 }
