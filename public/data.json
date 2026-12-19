@@ -3401,6 +3401,20 @@
       "jobTitle": "استشاري باطنية",
       "issueDate": "2026-12-16",
       "leaveType": "إجازة مرضية"
+    },
+    {
+      "leaveCode": "PSL26122037370",
+      "serviceCode": "PSL26122037370",
+      "nationalId": "1140140193",
+      "idNumber": "1140140193",
+      "name": "سعد سالم مزاحم باجابر",
+      "admissionDate": "2026-12-15",
+      "dischargeDate": "2026-12-15",
+      "leaveDuration": "1",
+      "doctorName": "سارة الدوسري",
+      "jobTitle": "طبيب عام",
+      "issueDate": "2026-12-15",
+      "leaveType": "إجازة مرضية"
     }
   ]
 }
