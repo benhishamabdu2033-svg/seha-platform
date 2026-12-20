@@ -3415,6 +3415,20 @@
       "jobTitle": "طبيب عام",
       "issueDate": "2026-12-15",
       "leaveType": "إجازة مرضية"
+    },
+    {
+      "leaveCode": "GSL26122070859",
+      "serviceCode": "GSL26122070859",
+      "nationalId": "1139110116",
+      "idNumber": "1139110116",
+      "name": "سعود صحن ذياب",
+      "admissionDate": "2026-12-20",
+      "dischargeDate": "2026-12-20",
+      "leaveDuration": "1",
+      "doctorName": "ظفر إقبال",
+      "jobTitle": "استشاري ",
+      "issueDate": "2026-12-20",
+      "leaveType": "إجازة مرضية"
     }
   ]
 }
